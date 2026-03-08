@@ -1,4 +1,5 @@
 # Character Name
+*Caption Phrase*
 
 Short Description
 
