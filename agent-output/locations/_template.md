@@ -3,6 +3,8 @@
 
 Description
 
+*Midjourney Prompt:*
+
 ## Geography
 
 * Location: 
@@ -24,18 +26,6 @@ Locations within the location that are important, or mentioned in the story, but
 
 **Name**: Description
 
-
-## Important Events
-
-### Backstory
-- Events that are mentioned and refered to, but not included 
-
-### Chapter Name
-- Significant Chapter Event
-
-## Current Status (As of End of Chapter Name)
-
-
 ## Loose Ends
 
 Any Loose ends this location might have for the story. 
@@ -44,4 +34,3 @@ Any Loose ends this location might have for the story.
 
 
 ## Notes
-

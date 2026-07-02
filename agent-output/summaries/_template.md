@@ -1,4 +1,9 @@
-# Tale # - (Title)
+#  #(Chapter Number) - (Title)
+*Chapter Caption*
+
+1 paragraph chapter teaser 
+
+*Midjourney Prompt:*
 
 ## Scenes 
 

@@ -1,7 +1,7 @@
 # Character Name
 *Caption Phrase*
 
-Short Description
+Short 1 paragraph overview
 
 ## Appearance
 
@@ -16,6 +16,8 @@ Short Appearance Description
 * Weight: in lbs
 * Style: any important dress, and fashion details
 
+*Midjourney Prompt:*
+
 ## Personality
 
 ### Framework
@@ -27,9 +29,11 @@ Short Appearance Description
 
 Full personality assessment
 
-## Motivations
-
+### Motivations
 - **Motivation**: Details 
+
+## Notable Character Connection
+- Character Name (PC/NPC) - connection summary.
 
 ## Important Events
 
@@ -38,6 +42,8 @@ Full personality assessment
 
 ### Chapter Name
 - Significant Chapter Event
+
+
 
 ## Current Status
 
